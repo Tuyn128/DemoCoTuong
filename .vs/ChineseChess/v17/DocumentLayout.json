@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|c:\\users\\acer\\downloads\\chinese chess\\chinesechess\\chinesechess\\pieces\\soldier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\pieces\\soldier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\chinesechess\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|c:\\users\\acer\\downloads\\chinese chess\\chinesechess\\chinesechess\\pieces\\cannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\pieces\\cannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\chinesechess\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|c:\\users\\acer\\downloads\\chinese chess\\chinesechess\\chinesechess\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\chinesechess\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\chinesechess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\chinesechess\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\chinesechess\\move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\chinesechess\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABF23A2-1560-4DEB-A89B-734DA8733B28}|ChineseChess\\ChineseChess.csproj|solutionrelative:chinesechess\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Soldier.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Pieces\\Soldier.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Pieces\\Soldier.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Pieces\\Soldier.cs",
+              "RelativeToolTip": "ChineseChess\\Pieces\\Soldier.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:31:45.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cannon.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Pieces\\Cannon.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Pieces\\Cannon.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Pieces\\Cannon.cs",
+              "RelativeToolTip": "ChineseChess\\Pieces\\Cannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAIAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:29:13.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Settings.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Settings.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Settings.cs",
+              "RelativeToolTip": "ChineseChess\\Settings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:28:44.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Program.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Program.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Program.cs",
+              "RelativeToolTip": "ChineseChess\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:28:44.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Engine.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Engine.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Engine.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Engine.cs",
+              "RelativeToolTip": "ChineseChess\\Engine.cs",
+              "ViewState": "AQIAAAsBAAAAAAAAAAAowAkAAABvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:28:44.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Board.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Board.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Board.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Board.cs",
+              "RelativeToolTip": "ChineseChess\\Board.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:28:44.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Player.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Player.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Player.cs",
+              "RelativeToolTip": "ChineseChess\\Player.cs",
+              "ViewState": "AQIAAGYAAAAAAAAAAAAgwDoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:28:44.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Move.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Move.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Move.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Move.cs",
+              "RelativeToolTip": "ChineseChess\\Move.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:28:44.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Game.cs",
+              "RelativeDocumentMoniker": "ChineseChess\\Game.cs",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\Game.cs",
+              "RelativeToolTip": "ChineseChess\\Game.cs",
+              "ViewState": "AQIAAB8DAAAAAAAAAAAmwHQDAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:28:45.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.config",
+              "DocumentMoniker": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\app.config",
+              "RelativeDocumentMoniker": "ChineseChess\\app.config",
+              "ToolTip": "C:\\Users\\acer\\Downloads\\chinese chess\\ChineseChess\\ChineseChess\\app.config",
+              "RelativeToolTip": "ChineseChess\\app.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-30T10:28:45.233Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
